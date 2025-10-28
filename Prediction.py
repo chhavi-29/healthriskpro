@@ -22,7 +22,7 @@ except Exception as e:
 
 # --- doctor-
 try:
- st.sidebar.image("doctor_avatar.png", use_column_width=True)
+ st.sidebar.image("doctor_avatar.png", use_container_width=True)
 except Exception as e:
     st.sidebar.warning(f"Could not load image: {e}")
 
